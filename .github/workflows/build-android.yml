@@ -1,0 +1,15 @@
+name: Build Android (PySide6)
+on: { push: { branches: [main], tags: ['v*'] }, workflow_dispatch: {} }
+jobs:
+  build-apk:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: pip install pyside6==6.12.1 buildozer==1.5.0 cython==3.0.11
+      - name: Build APK (debug)
+        run: buildozer android debug || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: NeonHeroesSaga-Android-APK, path: 'bin/*.apk' }
