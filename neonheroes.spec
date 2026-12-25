@@ -10,6 +10,7 @@ datas = [
     ('assets/facebook.svg', 'assets'), ('assets/telegram.svg', 'assets'),
     ('assets/sun.svg', 'assets'), ('assets/moon.svg', 'assets'),
     ('assets/update.svg', 'assets'),
+    ('assets/icon.png', 'assets'),
     ('assets/fonts', 'assets/fonts'),
     ('assets/worlds', 'assets/worlds'),
     ('VERSION', '.'),
