@@ -237,7 +237,7 @@ def _ver_tuple(text):
 def _asset_name_for(repo):
     r = repo.lower()
     if "android" in r:
-        return None
+        return "NeonHeroesSaga.apk"
     if "windows" in r:
         return "NeonHeroesSaga.zip"
     return "NeonHeroesSaga-x86_64.AppImage"

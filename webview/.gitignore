@@ -1,0 +1,7 @@
+*.keystore
+*.apk
+classes/
+dex-out/
+compiled.zip
+app-*.apk
+classes.dex
